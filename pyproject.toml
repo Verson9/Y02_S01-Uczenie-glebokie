@@ -1,0 +1,31 @@
+[project]
+name = "y02-s01-uczenie-glebokie"
+version = "0.1.0"
+description = "Y02_S01 — Uczenie głębokie i jego zastosowania (labs)"
+requires-python = ">=3.9,<3.10"
+dependencies = [
+  # Core scientific stack (3.9-compatible upper bounds)
+  "numpy>=1.26,<2.1",
+  "pandas>=2.1,<2.3",
+  "matplotlib>=3.8,<3.10",
+  "seaborn>=0.13",
+  "scipy>=1.11,<1.14",
+  "scikit-learn>=1.4,<1.7",
+  # Deep learning (last lines that still support Python 3.9)
+  "tensorflow>=2.16,<2.18",
+  "keras>=3.0,<3.6",
+  "torch>=2.2,<2.6",
+  "torchvision>=0.17,<0.21",
+  # Notebooks
+  "jupyterlab>=4.0",
+  "ipykernel>=6.29",
+  "ipywidgets>=8.1",
+]
+
+[dependency-groups]
+dev = [
+  "ruff>=0.6",
+]
+
+[tool.uv]
+package = false
